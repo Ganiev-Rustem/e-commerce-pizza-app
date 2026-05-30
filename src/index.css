@@ -1,0 +1,32 @@
+:root {
+  --font: "Open Sans", sans-serif;
+
+  --primary-color: #FE724C;
+  --primary-hover-color: #ba5b41;
+  --bg-color: #030303;
+
+  --text-color: #fff;
+  --text-secondary-color: #5B5B5E;
+  --text-dark-color: #000;
+  --email-color: #9EA1B1;
+  --separator-color: #626368;
+  --label-color: #C4C4C4;
+}
+
+* {
+  font-family: var(--font);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+a {
+  text-decoration: none;
+}
+ 

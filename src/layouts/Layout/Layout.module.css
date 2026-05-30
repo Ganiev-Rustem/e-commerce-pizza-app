@@ -1,0 +1,80 @@
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    padding: 30px;
+    border-right: 1px solid var(--separator-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.user {
+    margin-bottom: 46px;
+}
+
+.avatar {
+    margin-bottom: 21px;
+    border-radius: 50%;
+    box-shadow: 0 8px 40px 0 rgba(255, 197, 41, 0.25);
+}
+
+.name {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+.email {
+    color: var(--email-color);
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.link:hover {
+    color: var(--primary-color);
+}
+.active {
+    color: var(--primary-color);
+}
+
+.exit {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    align-self: flex-start;
+}
+
+.exit-icon {
+    background: transparent;
+}
+
+.content {
+    padding: 40px 60px;
+    width: 100%;
+}
+
+.cart-count {
+    background: var(--primary-color);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: 10px;
+    color: var(--text-color);
+}

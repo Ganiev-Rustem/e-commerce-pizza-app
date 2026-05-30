@@ -1,0 +1,30 @@
+ .input {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    border: 1px solid #EFEFEF;
+    box-shadow: 0px 0px 45px 0 rgba(233, 233, 233, 0.35);
+    border-radius: 10px;
+    padding: 16px 30px 16px 44px;
+    min-width: 200px;
+    
+}
+.input::placeholder {
+    color: var(--text-secondary-color);
+}
+.invalid {
+    border: 1px solid red;
+    background: rgb(71, 26, 26);
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.icon {
+    position: absolute;
+    left: 18px;
+    top: 18px;
+}

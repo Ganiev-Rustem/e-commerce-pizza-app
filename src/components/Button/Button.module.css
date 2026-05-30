@@ -1,0 +1,35 @@
+.button {
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.25s;
+    border: none;
+    color: var(--text-color);
+    border-radius: 29px;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.small {
+    font-size: 16px;
+    padding: 10px 25px;
+}
+.big {
+    font-size: 15px;
+    text-transform: uppercase;
+    padding: 20px 60px;
+    box-shadow: 0px 7px 20px 1px rgb(89 90 93 / 70%);
+}
+.tiny {
+    font-size: 16px;
+    padding: 9px 22px;
+}
+
+.accent {
+    background: var(--primary-color)
+    
+}
+
+.accent:hover {
+    background: var(--primary-hover-color)
+}

@@ -1,0 +1,42 @@
+.login-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.field-login {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.field-login label {
+    color: var(--label-color);
+    font-weight: 400;
+    font-size: 17px;
+}
+
+
+.links {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-secondary-color);
+}
+
+.links a {
+    color: var(--primary-color);
+}
+
+.error {
+    color: red;
+}

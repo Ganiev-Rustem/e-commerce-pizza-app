@@ -1,0 +1,18 @@
+ .input {
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 400;
+    color: var(--text-color);
+    border: 1px solid #eee;
+    box-shadow: 0px 0px 35px 0 rgba(233, 233, 233, 0.25);
+    border-radius: 10px;
+    padding: 20px;
+    
+}
+.input::placeholder {
+    color: var(--text-secondary-color);
+}
+.invalid {
+    border: 1px solid red;
+    background: rgb(71, 26, 26);
+}
